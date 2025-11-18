@@ -1,0 +1,1 @@
+quantum compiuting https://youtu.be/-1PsQIciMEc?si=nwbW63GLWvqPwyRx
